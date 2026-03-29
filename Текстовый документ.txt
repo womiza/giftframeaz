@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ata</title>
+
+<!-- Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;800&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* Arxa fon video */
+.bg-video {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 177.77vh;
+    height: 100vh;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Overlay */
+.overlay {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+/* Başlıq */
+.header {
+    padding: 40px 15px 10px 15px;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+/* Alt yazı */
+.subtext {
+    font-size: 14px;
+    font-weight: 400;
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+    line-height: 1.5;
+    color: #ffffffcc; /* bir az şəffaf ağ */
+}
+
+/* Video */
+video {
+    width: 90%;
+    max-width: 600px;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+/* Glass button */
+.button3d {
+    display: inline-block;
+    margin: 20px 0;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+    border-radius: 12px;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+.button3d:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: scale(1.05);
+}
+
+.button3d:active {
+    transform: scale(0.97);
+}
+
+/* Sosial ikonlar */
+.socials {
+    display: none;
+    margin-top: 12px;
+}
+
+.socials a {
+    margin: 0 8px;
+}
+
+.socials img {
+    width: 32px;
+    height: 32px;
+    transition: 0.3s;
+}
+
+.socials img:hover {
+    transform: scale(1.2);
+}
+
+/* Footer - qısa xəttlər və GiftFrameaz, lap aşağıda */
+.footer {
+    position: fixed;
+    bottom: 10px; /* ekrandan 10px yuxarı */
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: white;
+    z-index: 10;
+}
+
+.footer .line {
+    width: 30px; /* qısa xətt */
+    height: 1px;
+    background-color: white;
+    opacity: 0.6;
+    border: none;
+}
+
+.footer-text {
+    white-space: nowrap;
+}
+
+/* Mobil üçün */
+@media only screen and (max-width: 480px) {
+    .header {
+        font-size: 20px;
+        padding: 30px 10px 8px 10px;
+    }
+
+    .subtext {
+        font-size: 12px;
+        padding: 0 10px;
+    }
+
+    .button3d {
+        padding: 8px 18px;
+        font-size: 15px;
+    }
+
+    .socials img {
+        width: 28px;
+        height: 28px;
+    }
+
+    video {
+        width: 95%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- YouTube background -->
+<iframe class="bg-video"
+src="https://www.youtube.com/embed/bJaPDAEirMo?autoplay=1&mute=1&loop=1&playlist=bJaPDAEirMo&controls=0"
+frameborder="0"
+allow="autoplay">
+</iframe>
+
+<div class="overlay"></div>
+
+<!-- Başlıq -->
+<div class="header">
+ATA – GÜVƏN DEMƏKDİR!
+</div>
+
+<!-- Alt yazı -->
+<div class="subtext">
+Ata ilə oğul arasında dərin bir bağ vardır; biri həyatın dərslərini öyrədir, digəri isə onları yaşamağa çalışır. Bu münasibət sevgi, hörmət və qarşılıqlı öyrənmə ilə möhkəmlənir.
+</div>
+
+<!-- Sənin video -->
+<video autoplay muted loop controls>
+    <source src="video.mp4" type="video/mp4">
+</video>
+
+<!-- Glass Button -->
+<div class="button3d" onclick="showSocials()">
+Sifariş vermək üçün (tıkla)
+</div>
+
+<!-- Sosial ikonlar -->
+<div class="socials" id="socials">
+    <a href="https://wa.me/994702210610" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
+    <a href="https://www.instagram.com/giftframeaz" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram">
+    </a>
+</div>
+
+<!-- Footer - qısa xəttlər və GiftFrameaz -->
+<div class="footer">
+    <hr class="line">
+    <span class="footer-text">GiftFrameaz</span>
+    <hr class="line">
+</div>
+
+<script>
+function showSocials() {
+    document.getElementById("socials").style.display = "block";
+}
+</script>
+
+</body>
+</html>
